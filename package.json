@@ -1,0 +1,28 @@
+{
+  "name": "@rog0x/mcp-markdown-tools",
+  "version": "1.0.0",
+  "description": "MCP server providing tools for working with Markdown content",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "markdown",
+    "tools",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "marked": "^15.0.7",
+    "markdown-it": "^14.1.0"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^22.15.2",
+    "typescript": "^5.8.3"
+  }
+}
