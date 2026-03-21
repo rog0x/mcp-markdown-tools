@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-markdown-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-markdown-tools)
+
 # mcp-markdown-tools
 
 An MCP (Model Context Protocol) server that provides tools for working with Markdown content. Analyze, lint, format, and generate Markdown programmatically through any MCP-compatible client.
